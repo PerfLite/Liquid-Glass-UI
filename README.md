@@ -19,6 +19,7 @@
 
 <p>
   <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/liquid-glass-ui"><img src="https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge"></a>
   <a href="https://github.com/PerfLite/Liquid-Glass-UI/releases/latest"><img src="https://img.shields.io/badge/GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
 </p>
 
@@ -28,7 +29,7 @@
 
 | File / Файл | Description / Описание | Link / Ссылка |
 |---|---|---|
-| `Liquid Glass UI-1.0.jar` | Liquid Glass UI mod for Minecraft `1.21.1` (NeoForge) · Мод Liquid Glass UI для Minecraft `1.21.1` (NeoForge) | <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a> |
+| `Liquid Glass UI-1.0.jar` | Liquid Glass UI mod for Minecraft `1.21.1` (NeoForge) · Мод Liquid Glass UI для Minecraft `1.21.1` (NeoForge) | <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/liquid-glass-ui"><img src="https://img.shields.io/badge/CurseForge-F16436?style=flat-square&logo=curseforge&logoColor=white" alt="CurseForge"></a> |
 
 ## 📸 Screenshots / Скриншоты
 
