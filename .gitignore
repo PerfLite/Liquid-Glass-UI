@@ -23,3 +23,6 @@ LDLib2-1.21/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local agent instructions
+AGENTS.md
