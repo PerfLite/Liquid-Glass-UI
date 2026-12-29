@@ -1,0 +1,9 @@
+{
+  "customui.config.title": "Liquid Glass UI",
+  "customui.config.button": "Liquid Glass UI...",
+  "customui.config.slot_style": "슬롯 스타일: %s",
+  "customui.config.slot_style.etched": "에칭",
+  "customui.config.slot_style.adaptive": "적응형",
+  "customui.config.blur": "흐림: %s",
+  "customui.config.blur.off": "흐림: 끔"
+}

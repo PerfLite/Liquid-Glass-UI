@@ -1,0 +1,47 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.gradle.userdev' version '7.0.171'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = 'Liquid Glass UI'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    mavenLocal()
+    maven { url = 'https://maven.firstdark.dev/snapshots' }
+    maven { url = 'https://maven.shedaniel.me/' }
+    maven { url = 'https://maven.blamejared.com/' }
+    maven { url = 'https://modmaven.dev' }
+    flatDir { dirs 'run/mods' }
+}
+
+dependencies {
+    implementation "net.neoforged:neoforge:${neo_version}"
+    implementation ":ldlib2-neoforge-1.21.1-2.2.53-all:"
+
+    // LDLib2 jarjar'd transitive dependencies needed at compile time
+    implementation 'dev.vfyjxf:taffy:1.1.4'
+    implementation 'org.appliedenergistics.yoga:yoga:1.0.0'
+}
+
+runs {
+    client {
+        workingDirectory project.file('run')
+        systemProperty 'forge.logging.console.level', 'info'
+        jvmArguments '-Xmx4G'
+        modSource sourceSets.main
+        // Register mixin config for dev environment
+        jvmArgument '-Dmixin.config=customui.mixins.json'
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

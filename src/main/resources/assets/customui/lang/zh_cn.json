@@ -1,0 +1,9 @@
+{
+  "customui.config.title": "Liquid Glass UI",
+  "customui.config.button": "Liquid Glass UI...",
+  "customui.config.slot_style": "槽位样式：%s",
+  "customui.config.slot_style.etched": "蚀刻",
+  "customui.config.slot_style.adaptive": "自适应",
+  "customui.config.blur": "模糊强度：%s",
+  "customui.config.blur.off": "模糊强度：关"
+}

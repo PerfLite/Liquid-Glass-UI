@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+
+# IDE & tools
+.idea/
+.kiro/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Minecraft runtime directories
+run/
+runs/
+crash-reports/
+logs/
+*.log
+
+# Reference sources (not part of the mod)
+LDLib2-1.21/
+
+# OS files
+.DS_Store
+Thumbs.db

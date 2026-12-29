@@ -1,0 +1,41 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.CustomUI.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CustomContainerScreenMixin",
+    "CustomBeaconButtonMixin",
+    "CustomCreativeScreenMixin",
+    "CustomButtonMixin",
+    "CustomEffectsMixin",
+    "CustomTooltipMixin",
+    "CustomRecipeBookMixin",
+    "CustomRecipeTabButtonMixin",
+    "CustomRecipeSlotMixin",
+    "CustomStateButtonMixin",
+    "CustomImageButtonMixin",
+    "CustomGhostRecipeMixin",
+    "CustomOverlayRecipeMixin",
+    "CustomOverlayRecipeButtonMixin",
+    "CustomBeaconSpriteButtonMixin",
+    "CustomCrafterScreenMixin",
+    "CustomAdvancementsScreenMixin",
+    "CustomAdvancementTabMixin",
+    "CustomAdvancementTabContentsMixin",
+    "CustomAdvancementWidgetMixin",
+    "CustomSliderMixin",
+    "CustomSelectionListMixin",
+    "CustomEditBoxMixin",
+    "CustomLockButtonMixin",
+    "CustomGameModeSwitcherMixin",
+    "CustomGameModeSlotMixin",
+    "CustomHudEffectsMixin",
+    "CustomMenuPanoramaBlurMixin",
+    "CustomTitleScreenBlurMixin"
+  ],
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "customui.config.title": "Liquid Glass UI",
+  "customui.config.button": "Liquid Glass UI...",
+  "customui.config.slot_style": "Стиль слотов: %s",
+  "customui.config.slot_style.etched": "Гравировка",
+  "customui.config.slot_style.adaptive": "Адаптивные",
+  "customui.config.blur": "Размытие: %s",
+  "customui.config.blur.off": "Размытие: Выкл"
+}

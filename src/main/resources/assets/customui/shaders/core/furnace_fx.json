@@ -1,0 +1,16 @@
+{
+    "vertex": "customui:liquid_glass",
+    "fragment": "customui:furnace_fx",
+    "samplers": [],
+    "uniforms": [
+      { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+      { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+      { "name": "ColorModulator", "type": "float", "count": 4, "values": [ 1.0, 1.0, 1.0, 1.0 ] },
+      { "name": "U_Size", "type": "float", "count": 2, "values": [ 32.0, 32.0 ] },
+      { "name": "U_Mode", "type": "float", "count": 1, "values": [ 0.0 ] },
+      { "name": "U_Progress", "type": "float", "count": 1, "values": [ 0.5 ] },
+      { "name": "U_Pulse", "type": "float", "count": 1, "values": [ 1.0 ] },
+      { "name": "U_Param1", "type": "float", "count": 1, "values": [ 10.0 ] },
+      { "name": "U_Param2", "type": "float", "count": 1, "values": [ 1.7 ] }
+    ]
+}
