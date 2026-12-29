@@ -14,6 +14,11 @@
 </p>
 
 <p>
+  <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/modrinth/dt/liquid-glass-ui?logo=modrinth&style=flat-square&color=00AF5C&label=downloads" alt="Modrinth downloads"></a>
+</p>
+
+<p>
+  <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth"></a>
   <a href="https://github.com/PerfLite/Liquid-Glass-UI/releases/latest"><img src="https://img.shields.io/badge/GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
 </p>
 
@@ -23,7 +28,7 @@
 
 | File / Файл | Description / Описание | Link / Ссылка |
 |---|---|---|
-| `Liquid Glass UI-1.0.jar` | Liquid Glass UI mod for Minecraft `1.21.1` (NeoForge) · Мод Liquid Glass UI для Minecraft `1.21.1` (NeoForge) | <a href="https://github.com/PerfLite/Liquid-Glass-UI/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0-38bdf8?style=flat-square&logo=github&logoColor=white" alt="Release v1.0"></a> |
+| `Liquid Glass UI-1.0.jar` | Liquid Glass UI mod for Minecraft `1.21.1` (NeoForge) · Мод Liquid Glass UI для Minecraft `1.21.1` (NeoForge) | <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=flat-square&logo=modrinth&logoColor=white" alt="Modrinth"></a> |
 
 ## 📸 Screenshots / Скриншоты
 
