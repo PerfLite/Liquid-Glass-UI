@@ -19,6 +19,7 @@ import com.CustomUI.ui.CustomMerchantScreen;
 import com.CustomUI.ui.CustomSmithingScreen;
 import com.CustomUI.ui.CustomStonecutterScreen;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.PauseScreen;
 import net.minecraft.client.gui.screens.TitleScreen;
@@ -63,6 +64,7 @@ public class ClientEvents {
     private static final int EFFECT_PANEL_GAP = 8;
     private static final int SLOT_STYLE_BTN_WIDTH = 152;
     private static final int SLOT_STYLE_BTN_HEIGHT = 20;
+    private static final int CONFIG_BTN_BOTTOM_OFFSET = 54;
 
     @SubscribeEvent
     public static void onScreenRenderPre(ScreenEvent.Render.Pre event) {
@@ -84,11 +86,21 @@ public class ClientEvents {
             return;
         }
         int btnX = (screen.width - SLOT_STYLE_BTN_WIDTH) / 2;
-        int btnY = screen.height - 54;
-        Button configBtn = Button.builder(
+        int btnY = screen.height - CONFIG_BTN_BOTTOM_OFFSET;
+        Button configBtn = new Button(
+                btnX, btnY, SLOT_STYLE_BTN_WIDTH, SLOT_STYLE_BTN_HEIGHT,
                 Component.translatable("customui.config.button"),
-                btn -> Minecraft.getInstance().setScreen(new CustomConfigScreen(screen))
-        ).bounds(btnX, btnY, SLOT_STYLE_BTN_WIDTH, SLOT_STYLE_BTN_HEIGHT).build();
+                btn -> Minecraft.getInstance().setScreen(new CustomConfigScreen(screen)),
+                narration -> narration.get()
+        ) {
+            @Override
+            protected void renderWidget(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
+                // Keep centered after GUI scale or window resize when OptionsScreen repositions widgets without re-running init
+                this.setX((screen.width - this.width) / 2);
+                this.setY(screen.height - CONFIG_BTN_BOTTOM_OFFSET);
+                super.renderWidget(graphics, mouseX, mouseY, partialTick);
+            }
+        };
         event.addListener(configBtn);
     }
 
@@ -102,13 +114,29 @@ public class ClientEvents {
     public static void onRenderGuiLayer(net.neoforged.neoforge.client.event.RenderGuiLayerEvent.Pre event) {
         var mc = Minecraft.getInstance();
         var name = event.getName();
-        // Скрываем прицел когда открыт любой экран
+        // Hide crosshair whenever any screen is open
         if (mc.screen != null && name.equals(
                 net.neoforged.neoforge.client.gui.VanillaGuiLayers.CROSSHAIR)) {
             event.setCanceled(true);
             return;
         }
-        // Заменяем стандартный хотбар на кастомный
+        // Hide survival status bars and hotbar behind glass menu screens
+        if (mc.screen != null && com.CustomUI.ui.CustomUITheme.isGlassMenuScreen(mc.screen)) {
+            if (name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.HOTBAR)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.PLAYER_HEALTH)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.FOOD_LEVEL)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.ARMOR_LEVEL)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.AIR_LEVEL)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.EXPERIENCE_BAR)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.EXPERIENCE_LEVEL)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.VEHICLE_HEALTH)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.JUMP_METER)
+                    || name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.SELECTED_ITEM_NAME)) {
+                event.setCanceled(true);
+                return;
+            }
+        }
+        // Replace vanilla hotbar with our frosted glass hotbar
         if (mc.level != null && !mc.options.hideGui
                 && name.equals(net.neoforged.neoforge.client.gui.VanillaGuiLayers.HOTBAR)) {
             event.setCanceled(true);

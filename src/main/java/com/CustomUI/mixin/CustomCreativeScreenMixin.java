@@ -137,6 +137,12 @@ public abstract class CustomCreativeScreenMixin extends AbstractContainerScreen<
         super(menu, inventory, title);
     }
 
+    @Override
+    public void renderBackground(GuiGraphics graphics, int mouseX, int mouseY, float partialTick) {
+        graphics.fill(0, 0, this.width, this.height, CustomUITheme.DIM_BG);
+        this.renderBg(graphics, partialTick, mouseX, mouseY);
+    }
+
     @Inject(method = "renderBg", at = @At("HEAD"), cancellable = true)
     private void customui$renderGlassBg(GuiGraphics graphics, float partialTick, int mouseX, int mouseY, CallbackInfo ci) {
         // Capture and blur the world backdrop once for panel, tabs, buttons, and effect cards

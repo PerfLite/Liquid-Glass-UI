@@ -13,6 +13,19 @@ import net.neoforged.api.distmarker.OnlyIn;
 @OnlyIn(Dist.CLIENT)
 public class CustomAnvilScreen extends AnvilScreen {
 
+    private static final int PANEL_PADDING = 4;
+    private static final int INPUT_OFFSET_X = 59;
+    private static final int INPUT_OFFSET_Y = 20;
+    private static final int INPUT_WIDTH = 110;
+    private static final int INPUT_HEIGHT = 16;
+    private static final int PLUS_OFFSET_X = 53;
+    private static final int PLUS_OFFSET_Y = 51;
+    private static final int ARROW_OFFSET_X = 106;
+    private static final int ARROW_OFFSET_Y = 51;
+    private static final int SYMBOL_COLOR = 0xFFAAAAAA;
+    private static final int ARROW_VALID_COLOR = 0xFFCCCCCC;
+    private static final int ARROW_INVALID_COLOR = 0xFFFF5555;
+
     private static final SDFRectTexture INPUT_BG = SDFRectTexture.of(0x66000000)
             .setRadius(5).setBorderColor(0x44FFFFFF).setStroke(0.8f);
 
@@ -32,12 +45,17 @@ public class CustomAnvilScreen extends AnvilScreen {
 
     @Override
     protected void renderBg(GuiGraphics graphics, float partialTick, int mouseX, int mouseY) {
-        CustomUITheme.PANEL.draw(graphics, mouseX, mouseY, leftPos - 4, topPos - 4, imageWidth + 8, imageHeight + 8, partialTick);
+        CustomUITheme.PANEL.draw(
+                graphics, mouseX, mouseY,
+                leftPos - PANEL_PADDING, topPos - PANEL_PADDING,
+                imageWidth + PANEL_PADDING * 2, imageHeight + PANEL_PADDING * 2,
+                partialTick
+        );
 
-        // Поле ввода имени предмета
-        INPUT_BG.draw(graphics, mouseX, mouseY, leftPos + 59, topPos + 20, 110, 16, partialTick);
+        // Item rename input box background
+        INPUT_BG.draw(graphics, mouseX, mouseY, leftPos + INPUT_OFFSET_X, topPos + INPUT_OFFSET_Y, INPUT_WIDTH, INPUT_HEIGHT, partialTick);
 
-        // Слоты (0..2 — наковальня, 3..38 — инвентарь игрока)
+        // Slots (0..2 anvil, 3..38 player inventory)
         for (int i = 0; i < menu.slots.size(); i++) {
             var slot = menu.slots.get(i);
             CustomUITheme.drawSlot(
@@ -48,16 +66,16 @@ public class CustomAnvilScreen extends AnvilScreen {
             );
         }
 
-        // Знак "+" между входными слотами
-        graphics.drawString(font, "+", leftPos + 53, topPos + 51, 0xFFAAAAAA, false);
+        // "+" sign between input slots
+        graphics.drawString(font, "+", leftPos + PLUS_OFFSET_X, topPos + PLUS_OFFSET_Y, SYMBOL_COLOR, false);
 
-        // Стрелка к результату (красная если рецепт невалидный)
+        // Arrow to output slot (red cross when recipe is invalid)
         boolean invalid = (menu.getSlot(0).hasItem() || menu.getSlot(1).hasItem()) && !menu.getSlot(2).hasItem();
-        graphics.drawString(font, invalid ? "×" : "→", leftPos + 106, topPos + 51, invalid ? 0xFFFF5555 : 0xFFCCCCCC, false);
+        graphics.drawString(font, invalid ? "×" : "→", leftPos + ARROW_OFFSET_X, topPos + ARROW_OFFSET_Y, invalid ? ARROW_INVALID_COLOR : ARROW_VALID_COLOR, false);
     }
 
     @Override
     protected void renderSlotHighlight(GuiGraphics graphics, Slot slot, int mouseX, int mouseY, float partialTick) {
-        CustomUITheme.SLOT_HIGHLIGHT.draw(graphics, mouseX, mouseY, slot.x - 1, slot.y - 1, 18, 18, partialTick);
+        CustomUITheme.SLOT_HIGHLIGHT.draw(graphics, mouseX, mouseY, slot.x - 1, slot.y - 1, CustomUITheme.SLOT_SIZE, CustomUITheme.SLOT_SIZE, partialTick);
     }
 }

@@ -32,7 +32,9 @@
     "CustomGameModeSlotMixin",
     "CustomHudEffectsMixin",
     "CustomMenuPanoramaBlurMixin",
-    "CustomTitleScreenBlurMixin"
+    "CustomTitleScreenBlurMixin",
+    "CustomAdvancementToastMixin",
+    "CustomRecipeToastMixin"
   ],
   "mixins": [],
   "injectors": {

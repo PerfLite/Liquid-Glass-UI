@@ -42,7 +42,7 @@ public class CustomEnchantmentScreen extends EnchantmentScreen {
     protected void renderBg(GuiGraphics graphics, float partialTick, int mouseX, int mouseY) {
         CustomUITheme.PANEL.draw(graphics, mouseX, mouseY, leftPos - 4, topPos - 4, imageWidth + 8, imageHeight + 8, partialTick);
 
-        // Слоты (0 — предмет, 1 — лазурит, 2..37 — инвентарь игрока)
+        // Slots (0 item, 1 lapis lazuli, 2..37 player inventory)
         for (int i = 0; i < menu.slots.size(); i++) {
             var slot = menu.slots.get(i);
             CustomUITheme.drawSlot(
@@ -53,7 +53,7 @@ public class CustomEnchantmentScreen extends EnchantmentScreen {
             );
         }
 
-        // 3 карточки зачарований справа
+        // 3 enchantment option cards on the right
         int lapis = menu.getGoldCount();
         int playerLvl = minecraft != null && minecraft.player != null ? minecraft.player.experienceLevel : 0;
         boolean creative = minecraft != null && minecraft.player != null && minecraft.player.getAbilities().instabuild;
@@ -93,7 +93,7 @@ public class CustomEnchantmentScreen extends EnchantmentScreen {
 
     @Override
     protected void renderSlotHighlight(GuiGraphics graphics, Slot slot, int mouseX, int mouseY, float partialTick) {
-        CustomUITheme.SLOT_HIGHLIGHT.draw(graphics, mouseX, mouseY, slot.x - 1, slot.y - 1, 18, 18, partialTick);
+        CustomUITheme.SLOT_HIGHLIGHT.draw(graphics, mouseX, mouseY, slot.x - 1, slot.y - 1, CustomUITheme.SLOT_SIZE, CustomUITheme.SLOT_SIZE, partialTick);
     }
 
     @Override

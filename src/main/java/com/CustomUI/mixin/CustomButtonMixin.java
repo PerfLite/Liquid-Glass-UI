@@ -40,10 +40,12 @@ public abstract class CustomButtonMixin extends AbstractWidget {
     )
     private void customui$drawGlassButton(GuiGraphics graphics, ResourceLocation sprite, int x, int y, int width, int height) {
         if (CustomUITheme.isGlassWidgetScreen(Minecraft.getInstance().screen)) {
+            boolean highlighted = this.isHovered()
+                    || (this.isFocused() && Minecraft.getInstance().getLastInputType().isKeyboard());
             float borderA = !this.active
                     ? CUSTOMUI$BORDER_DISABLED_A
-                    : (this.isHoveredOrFocused() ? CUSTOMUI$BORDER_HOVER_A : CUSTOMUI$BORDER_DEFAULT_A);
-            float tintA = this.isHoveredOrFocused() ? 0.48f : LiquidGlassRenderer.DEFAULT_TINT_A;
+                    : (highlighted ? CUSTOMUI$BORDER_HOVER_A : CUSTOMUI$BORDER_DEFAULT_A);
+            float tintA = highlighted ? 0.48f : LiquidGlassRenderer.DEFAULT_TINT_A;
             LiquidGlassRenderer.drawCaptured(
                     graphics,
                     x + CUSTOMUI$BTN_INSET, y + CUSTOMUI$BTN_INSET,

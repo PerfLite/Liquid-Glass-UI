@@ -43,8 +43,10 @@ public abstract class CustomSliderMixin extends AbstractWidget {
             return;
         }
 
+        boolean highlighted = this.isHovered()
+                || (this.isFocused() && Minecraft.getInstance().getLastInputType().isKeyboard());
         if (sprite.getPath().contains("handle")) {
-            var handle = this.isHoveredOrFocused() ? GlassTextures.SLIDER_HANDLE_HOVER : GlassTextures.SLIDER_HANDLE_IDLE;
+            var handle = highlighted ? GlassTextures.SLIDER_HANDLE_HOVER : GlassTextures.SLIDER_HANDLE_IDLE;
             handle.draw(
                     graphics, 0, 0,
                     x + 1.0f, y + CUSTOMUI$HANDLE_INSET_Y,
@@ -52,7 +54,7 @@ public abstract class CustomSliderMixin extends AbstractWidget {
                     0
             );
         } else {
-            float borderA = this.isHoveredOrFocused() ? 0.65f : 0.34f;
+            float borderA = highlighted ? 0.65f : 0.34f;
             LiquidGlassRenderer.drawCaptured(
                     graphics,
                     x + CUSTOMUI$TRACK_INSET, y + CUSTOMUI$TRACK_INSET,

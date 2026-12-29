@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; }
+      .card { fill: rgba(255, 255, 255, 0.08); stroke: rgba(255, 255, 255, 0.28); }
+      .slot { fill: rgba(255, 255, 255, 0.09); stroke: rgba(255, 255, 255, 0.26); }
+      .title { fill: #ffffff; }
+      .subtitle { fill: #cbd5e1; }
+
+      @media (prefers-color-scheme: light) {
+        .bg { fill: #eef4fb; }
+        .card { fill: rgba(255, 255, 255, 0.62); stroke: rgba(15, 23, 42, 0.14); }
+        .slot { fill: rgba(255, 255, 255, 0.55); stroke: rgba(15, 23, 42, 0.16); }
+        .title { fill: #0f172a; }
+        .subtitle { fill: #334155; }
+      }
+    </style>
+    <clipPath id="cardClip">
+      <rect width="1200" height="260" rx="18"/>
+    </clipPath>
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="diamondGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="260" class="bg"/>
+
+    <!-- Soft ambient liquid orbs -->
+    <circle cx="230" cy="70" r="190" fill="url(#orbBlue)">
+      <animate attributeName="cx" values="230;265;230" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="70;95;70" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="240" r="220" fill="url(#orbTeal)">
+      <animate attributeName="cx" values="620;575;620" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="990" cy="80" r="195" fill="url(#orbViolet)">
+      <animate attributeName="cx" values="990;955;990" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;110;80" dur="11s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Frosted glass centerpiece panel -->
+    <rect x="64" y="34" width="1072" height="192" rx="22" class="card" stroke-width="1.6"/>
+    <rect x="64" y="34" width="1072" height="192" rx="22" fill="url(#sheen)"/>
+
+    <!-- Left 2x2 glass slot grid -->
+    <g transform="translate(132, 84)">
+      <rect x="0" y="0" width="42" height="42" rx="9" class="slot" stroke-width="1.2"/>
+      <rect x="50" y="0" width="42" height="42" rx="9" class="slot" stroke-width="1.2"/>
+      <rect x="0" y="50" width="42" height="42" rx="9" class="slot" stroke-width="1.2"/>
+      <rect x="50" y="50" width="42" height="42" rx="9" class="slot" stroke-width="1.2"/>
+      <!-- Diamond accent inside top-left slot -->
+      <polygon points="21,10 31,21 21,32 11,21" fill="url(#diamondGrad)" opacity="0.95"/>
+      <polygon points="21,10 26,21 21,21 16,21" fill="#ecfeff" opacity="0.65"/>
+    </g>
+
+    <!-- Right mini hotbar capsule -->
+    <g transform="translate(932, 108)">
+      <rect x="0" y="0" width="136" height="46" rx="12" class="slot" stroke-width="1.2"/>
+      <rect x="6" y="6" width="34" height="34" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+      <rect x="51" y="6" width="34" height="34" rx="8" fill="rgba(255,255,255,0.18)" stroke="rgba(255,255,255,0.85)" stroke-width="1.8"/>
+      <rect x="96" y="6" width="34" height="34" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+      <circle cx="68" cy="23" r="6" fill="url(#diamondGrad)"/>
+    </g>
+
+    <!-- Title + Subtitle -->
+    <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="60" font-weight="650" class="title">Liquid Glass UI</text>
+    <text x="600" y="166" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" class="subtitle">Frosted Glass Overhaul · Minecraft 1.21.1 · NeoForge · LDLib2</text>
+  </g>
+</svg>

@@ -82,11 +82,11 @@ public class CustomSmithingScreen extends SmithingScreen {
             );
         }
 
-        // Стрелка к результату
+        // Arrow to output slot
         boolean invalid = (menu.getSlot(0).hasItem() || menu.getSlot(1).hasItem() || menu.getSlot(2).hasItem()) && !menu.getSlot(3).hasItem();
         graphics.drawString(font, invalid ? "×" : "→", leftPos + 75, topPos + 52, invalid ? 0xFFFF5555 : 0xFFCCCCCC, false);
 
-        // 3D-превью брони справа
+        // 3D armor stand preview on the right
         PREVIEW_BOX.draw(graphics, mouseX, mouseY, leftPos + 122, topPos + 14, 46, 62, partialTick);
         updateArmorPreview();
         if (previewStand != null) {
@@ -101,7 +101,7 @@ public class CustomSmithingScreen extends SmithingScreen {
 
     @Override
     protected void renderSlotHighlight(GuiGraphics graphics, Slot slot, int mouseX, int mouseY, float partialTick) {
-        CustomUITheme.SLOT_HIGHLIGHT.draw(graphics, mouseX, mouseY, slot.x - 1, slot.y - 1, 18, 18, partialTick);
+        CustomUITheme.SLOT_HIGHLIGHT.draw(graphics, mouseX, mouseY, slot.x - 1, slot.y - 1, CustomUITheme.SLOT_SIZE, CustomUITheme.SLOT_SIZE, partialTick);
     }
 
     @Override

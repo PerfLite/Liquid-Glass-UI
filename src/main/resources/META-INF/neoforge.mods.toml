@@ -8,6 +8,7 @@ config = "customui.mixins.json"
 modId = "customui"
 version = "1.0"
 displayName = "Liquid Glass UI"
+logoFile = "logo.png"
 authors = "PerfLite"
 description = "Frosted liquid glass UI overhaul powered by LDLib2 and Minecraft's native blur."
 
