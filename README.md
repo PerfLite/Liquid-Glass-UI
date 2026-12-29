@@ -15,6 +15,7 @@
 
 <p>
   <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/modrinth/dt/liquid-glass-ui?logo=modrinth&style=flat-square&color=00AF5C&label=downloads" alt="Modrinth downloads"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/liquid-glass-ui"><img src="https://img.shields.io/curseforge/dt/1916747?logo=curseforge&style=flat-square&color=F16436&label=downloads" alt="CurseForge downloads"></a>
 </p>
 
 <p>
