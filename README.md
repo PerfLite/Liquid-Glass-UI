@@ -70,7 +70,7 @@ Client-side frosted **Liquid Glass UI** overhaul for Minecraft `1.21.1` (NeoForg
 |---|---|
 | Minecraft | `1.21.1` |
 | NeoForge | `21.1.216+` |
-| LDLib2 (`LowDragLib2`) | `2.2.53+` (required) |
+| LDLib2 (`LowDragLib2`) | `2.2.53+` (required) — [Modrinth](https://modrinth.com/mod/ldlib) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ldlib) · [GitHub](https://github.com/Low-Drag-MC/LDLib-MultiLoader) |
 
 ### Build
 
@@ -111,7 +111,7 @@ Client-side frosted **Liquid Glass UI** overhaul for Minecraft `1.21.1` (NeoForg
 |---|---|
 | Minecraft | `1.21.1` |
 | NeoForge | `21.1.216+` |
-| LDLib2 (`LowDragLib2`) | `2.2.53+` (обязательно) |
+| LDLib2 (`LowDragLib2`) | `2.2.53+` (обязательно) — [Modrinth](https://modrinth.com/mod/ldlib) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/ldlib) · [GitHub](https://github.com/Low-Drag-MC/LDLib-MultiLoader) |
 
 ### Сборка
 
