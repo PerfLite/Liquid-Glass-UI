@@ -10,7 +10,6 @@
 <p>
   <img src="https://img.shields.io/github/license/PerfLite/Liquid-Glass-UI?style=flat-square" alt="license">
   <img src="https://img.shields.io/github/languages/top/PerfLite/Liquid-Glass-UI?style=flat-square" alt="language">
-  <img src="https://img.shields.io/github/v/release/PerfLite/Liquid-Glass-UI?style=flat-square&color=38bdf8" alt="release">
 </p>
 
 <p>
@@ -21,7 +20,6 @@
 <p>
   <a href="https://modrinth.com/mod/liquid-glass-ui"><img src="https://img.shields.io/badge/Modrinth-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white" alt="Modrinth"></a>
   <a href="https://www.curseforge.com/minecraft/mc-mods/liquid-glass-ui"><img src="https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white" alt="CurseForge"></a>
-  <a href="https://github.com/PerfLite/Liquid-Glass-UI/releases/latest"><img src="https://img.shields.io/badge/GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases"></a>
 </p>
 
 </div>
